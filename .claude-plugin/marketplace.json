@@ -1,0 +1,361 @@
+{
+  "name": "ormus-skills",
+  "description": "One marketplace for 39 plugins of Claude Code skills, each one in its own repository",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "auto-docs",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/auto-docs-skills"
+      },
+      "description": "Generates and maintains project documentation from the code: README, API reference, architecture notes, setup docs. Re-runnable to keep docs in sync after refactors.",
+      "homepage": "https://github.com/HermeticOrmus/auto-docs-skills"
+    },
+    {
+      "name": "automate",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/automate-skills"
+      },
+      "description": "Turn a repetitive task into a reliable automation script: scope the task, pick the simplest tool, implement the smallest version, add error handling and idempotency, dry-run then schedule.",
+      "homepage": "https://github.com/HermeticOrmus/automate-skills"
+    },
+    {
+      "name": "calcinate",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/calcinate-skills"
+      },
+      "description": "Calcination, Stage 1 of the Magnum Opus: burn project bloat to reveal essence. Declare three-layer intent, run four parallel scans, remove item by item with verify and git revert.",
+      "homepage": "https://github.com/HermeticOrmus/calcinate-skills"
+    },
+    {
+      "name": "code-comprehension-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/code-comprehension-skills"
+      },
+      "description": "One skill for understanding an unfamiliar codebase: purpose and entry points, directory map, one traced flow, core abstractions",
+      "homepage": "https://github.com/HermeticOrmus/code-comprehension-skills"
+    },
+    {
+      "name": "code-review-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/code-review-skills"
+      },
+      "description": "Domain-aware code review: classify the change (algorithm, API, security, data, UI, infrastructure), then review for the failure modes that domain has.",
+      "homepage": "https://github.com/HermeticOrmus/code-review-skills"
+    },
+    {
+      "name": "commit-standard-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/commit-standard-skills"
+      },
+      "description": "Disciplined git commit messages following the Ormus Commit Standard (OCS) v1.0: type(scope) structure, imperative subject, no emoji, no AI footers, atomicity rules.",
+      "homepage": "https://github.com/HermeticOrmus/commit-standard-skills"
+    },
+    {
+      "name": "dx-audit-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/dx-audit-skills"
+      },
+      "description": "Audits developer experience in a codebase (README, setup, scripts, contributing guide, env docs, error messages, tooling), scores onboarding friction, and reports findings or applies fixes.",
+      "homepage": "https://github.com/HermeticOrmus/dx-audit-skills"
+    },
+    {
+      "name": "git-workflow",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/git-workflow-skills"
+      },
+      "description": "A git workflow for reviewable changes: start from fresh main, branch with intent, commit in logical units, write conventional-commit messages, push, and open a reviewable PR.",
+      "homepage": "https://github.com/HermeticOrmus/git-workflow-skills"
+    },
+    {
+      "name": "hermetic-laws-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/hermetic-laws-skills"
+      },
+      "description": "One skill that applies the seven Hermetic Principles to software engineering decisions",
+      "homepage": "https://github.com/HermeticOrmus/hermetic-laws-skills"
+    },
+    {
+      "name": "hypothesis-debugging",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/hypothesis-debugging-skills"
+      },
+      "description": "Hypothesis-driven debugging protocol: reproduce, isolate, hypothesize, test, fix, document. Find the root cause, not a workaround.",
+      "homepage": "https://github.com/HermeticOrmus/hypothesis-debugging-skills"
+    },
+    {
+      "name": "learning-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/learning-skills"
+      },
+      "description": "Five skills for learning any technology: roadmap, explain, practice, cheatsheet, compare",
+      "homepage": "https://github.com/HermeticOrmus/learning-skills"
+    },
+    {
+      "name": "linux-sysadmin-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/linux-sysadmin-skills"
+      },
+      "description": "Five Linux system administration workflows as skills: security, performance, diagnose, monitor, maintain",
+      "homepage": "https://github.com/HermeticOrmus/linux-sysadmin-skills"
+    },
+    {
+      "name": "magnum-opus-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/magnum-opus-skills"
+      },
+      "description": "One skill for the seven-stage Magnum Opus workflow: calcination, dissolution, separation, conjunction, fermentation, distillation, coagulation",
+      "homepage": "https://github.com/HermeticOrmus/magnum-opus-skills"
+    },
+    {
+      "name": "markdown-discipline",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/markdown-discipline-skills"
+      },
+      "description": "Markdown writing discipline that strips AI tells: no em dashes, no marketing fluff, no emoji bullets, sentence case headings.",
+      "homepage": "https://github.com/HermeticOrmus/markdown-discipline-skills"
+    },
+    {
+      "name": "mars",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/mars-skills"
+      },
+      "description": "Production-readiness audit for the five mortal sins of vibe-coded MVPs: data model drift, happy path delusion, observability void, unit economics buried in code, environment confusion. Rates findings by severity and returns a verdict.",
+      "homepage": "https://github.com/HermeticOrmus/mars-skills"
+    },
+    {
+      "name": "md-overhaul-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/claude-md-overhaul-skills"
+      },
+      "description": "Audit the Claude Code memory layer: measure CLAUDE.md and MEMORY.md against the documented caps, find sync conflicts, identify gaps tier by tier.",
+      "homepage": "https://github.com/HermeticOrmus/claude-md-overhaul-skills"
+    },
+    {
+      "name": "mem-search-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/mem-search-skills"
+      },
+      "description": "One skill for searching claude-mem's cross-session memory: search, filter, then fetch",
+      "homepage": "https://github.com/HermeticOrmus/mem-search-skills"
+    },
+    {
+      "name": "naming",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/naming-skills"
+      },
+      "description": "Product naming methodology: mine the brand's existing vocabulary first, converge through register pivots, scale to suite architecture when the scope expands.",
+      "homepage": "https://github.com/HermeticOrmus/naming-skills"
+    },
+    {
+      "name": "ormus-absorb",
+      "source": {
+        "source": "github",
+        "repo": "Ormus-Solutions/ormus-absorb"
+      },
+      "description": "Distill what a Claude session taught you into persistent memory. The learning ritual.",
+      "homepage": "https://github.com/Ormus-Solutions/ormus-absorb"
+    },
+    {
+      "name": "ormus-agent-ops",
+      "source": {
+        "source": "github",
+        "repo": "Ormus-Solutions/ormus-agent-ops"
+      },
+      "description": "Operator's playbook for autonomous coding agents: status, triage, ops, inspect, sweep, clean, evolve. 7 composable Claude Code skills.",
+      "homepage": "https://github.com/Ormus-Solutions/ormus-agent-ops"
+    },
+    {
+      "name": "ormus-explore",
+      "source": {
+        "source": "github",
+        "repo": "Ormus-Solutions/ormus-explore"
+      },
+      "description": "Token-optimized structural code search using tree-sitter AST parsing.",
+      "homepage": "https://github.com/Ormus-Solutions/ormus-explore"
+    },
+    {
+      "name": "ormus-handoff",
+      "source": {
+        "source": "github",
+        "repo": "Ormus-Solutions/ormus-handoff"
+      },
+      "description": "Session state capture for Claude Code. Resume work tomorrow where you left off, even on a different machine.",
+      "homepage": "https://github.com/Ormus-Solutions/ormus-handoff"
+    },
+    {
+      "name": "ormus-pickup",
+      "source": {
+        "source": "github",
+        "repo": "Ormus-Solutions/ormus-pickup"
+      },
+      "description": "Restore session context at the start of a new Claude Code session. The entry ritual, inverse of /handoff.",
+      "homepage": "https://github.com/Ormus-Solutions/ormus-pickup"
+    },
+    {
+      "name": "ormus-vibe-proof",
+      "source": {
+        "source": "github",
+        "repo": "Ormus-Solutions/ormus-vibe-proof"
+      },
+      "description": "Security hardening for vibe-coded full-stack apps. Parallel audit agents, prioritized fix queue, ready-to-paste fix patterns.",
+      "homepage": "https://github.com/Ormus-Solutions/ormus-vibe-proof"
+    },
+    {
+      "name": "osint-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/osint-skills"
+      },
+      "description": "One skill for OSINT research on public sources: five waves from surface map to a cited briefing",
+      "homepage": "https://github.com/HermeticOrmus/osint-skills"
+    },
+    {
+      "name": "prime-context",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/prime-context-skills"
+      },
+      "description": "Prime project context at the start of a session: read the project's words, map the structure, name the stack and key files, summarize recent git, and produce a compact orientation.",
+      "homepage": "https://github.com/HermeticOrmus/prime-context-skills"
+    },
+    {
+      "name": "python-conventions",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/python-conventions-skills"
+      },
+      "description": "Modern Python (3.11+) conventions as a skill: type discipline, pathlib, async patterns, structlog, ruff, mypy strict and pytest defaults.",
+      "homepage": "https://github.com/HermeticOrmus/python-conventions-skills"
+    },
+    {
+      "name": "quick-fix-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/quick-fix-skills"
+      },
+      "description": "Fast troubleshooting triage for common, obvious issues: what is broken, what changed, the usual suspect, the smallest fix, and when to escalate.",
+      "homepage": "https://github.com/HermeticOrmus/quick-fix-skills"
+    },
+    {
+      "name": "riper-workflow",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/riper-workflow-skills"
+      },
+      "description": "RIPER methodology as a Claude Code skill: Research, Innovate, Plan, Execute, Review. Five phases with separate access modes, an artifact per phase, and an approval gate before Execute.",
+      "homepage": "https://github.com/HermeticOrmus/riper-workflow-skills"
+    },
+    {
+      "name": "session-handoff-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/session-handoff-skills"
+      },
+      "description": "One skill for session handoff discipline: write HANDOFF.md at session end, read it at session start",
+      "homepage": "https://github.com/HermeticOrmus/session-handoff-skills"
+    },
+    {
+      "name": "setup-env",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/setup-env-skills"
+      },
+      "description": "Set up a project's development environment: check requirements, install the runtime and dependencies from the lockfile, configure env and config, verify with a first run, and document the steps.",
+      "homepage": "https://github.com/HermeticOrmus/setup-env-skills"
+    },
+    {
+      "name": "shell-safety",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/shell-safety-skills"
+      },
+      "description": "Shell-safety discipline for bash and sh scripts: set -euo pipefail boilerplate, quoting, arrays, error handling, anti-patterns",
+      "homepage": "https://github.com/HermeticOrmus/shell-safety-skills"
+    },
+    {
+      "name": "six-day-cycle",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/six-day-cycle-skills"
+      },
+      "description": "Six-Day Development Cycle as a Claude Code skill: Day 1 Ideate, Day 2 Design, Days 3-4 Build, Day 5 Test and Polish, Day 6 Launch, then mandatory Rest.",
+      "homepage": "https://github.com/HermeticOrmus/six-day-cycle-skills"
+    },
+    {
+      "name": "tdd",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/tdd-skills"
+      },
+      "description": "Test-driven development discipline: write the failing test first, then Red-Green-Refactor, one test at a time, for JavaScript/TypeScript and Python.",
+      "homepage": "https://github.com/HermeticOrmus/tdd-skills"
+    },
+    {
+      "name": "token-optimization-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/token-optimization-skills"
+      },
+      "description": "One skill for Claude Code token optimization: context compaction, thinking budget, selective reads, cache awareness",
+      "homepage": "https://github.com/HermeticOrmus/token-optimization-skills"
+    },
+    {
+      "name": "typescript-conventions",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/typescript-conventions-skills"
+      },
+      "description": "TypeScript conventions as a skill: strict: true, never any, discriminated unions, Result types over throw, satisfies over as, as const over enum.",
+      "homepage": "https://github.com/HermeticOrmus/typescript-conventions-skills"
+    },
+    {
+      "name": "unwoke",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/unwoke-skills"
+      },
+      "description": "Direct communication mode: no hedging, no disclaimers, no moralizing, no ideological framing. Symmetric engagement across positions.",
+      "homepage": "https://github.com/HermeticOrmus/unwoke-skills"
+    },
+    {
+      "name": "vibe-engineer-skills",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/vibe-engineer-skills"
+      },
+      "description": "Five principles for the human directing AI codegen: hypothesis before help, scoped prompts, validate before accepting, reject working-but-wrong, AI output is a draft",
+      "homepage": "https://github.com/HermeticOrmus/vibe-engineer-skills"
+    },
+    {
+      "name": "vibe-proof",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/vibe-proof-skills"
+      },
+      "description": "Security hardening for vibe-coded full-stack apps: parallel audit across frontend, backend, and config, then fixes by severity.",
+      "homepage": "https://github.com/HermeticOrmus/vibe-proof-skills"
+    }
+  ]
+}
